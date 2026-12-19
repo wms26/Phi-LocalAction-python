@@ -1,0 +1,14 @@
+# --- 运行产物 / 用户私有数据（切勿提交）喵 ---
+*.ab
+phigros.tar
+DecryptSave.xml
+DecryptSave.json
+skip_keys.txt
+com.PigeonGames.Phigros.v2.playerprefs.xml
+.userdata
+temp/
+
+# --- Python喵 ---
+__pycache__/
+*.pyc
+.venv/

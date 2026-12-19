@@ -1,3 +1,8 @@
+# Python dependencies (pip)喵
+# 在 Termux 里先执行：pkg install python python-pip
+# 然后：python -m pip install -r PhiLocalLib/requirement.txt
+
+# 读 config.yaml 用喵
 pyyaml
+# AES 加解密（Crypto.Cipher）用喵；PyPI 上已废弃的 Crypto/crypto 包不要装喵
 pycryptodome
-lxml
