@@ -11,4 +11,5 @@ temp/
 # --- Python喵 ---
 __pycache__/
 *.pyc
-.venv/
+.venv/.idea/
+.idea/
